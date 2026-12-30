@@ -8,7 +8,7 @@ W każdej ekipie jest ktoś, kto planuje za wszystkich. Itino robi to za niego.
 
 > **Itino pojawi się w App Store na iPhone’a.** Zalogujcie się na GitHubie i kliknijcie „Watch” na górze. Wybierzcie „Custom”, zaznaczcie „Releases” i naciśnijcie „Apply”. GitHub da Wam znać w dniu premiery.
 
-<p align="center"><img src="obrazy/przed-wyjazdem.png" width="100%" alt="Trzy ekrany Itino: rozmowa, która zmienia plan, gotowy plan Lizbony i lista rzeczy do spakowania."></p>
+<p align="center"><img src="obrazy/przed-wyjazdem.png" width="100%" alt="Trzy ekrany Itino: rozmowa, która zmienia plan, gotowy plan i lista rzeczy do spakowania."></p>
 
 ## Przed wyjazdem
 
@@ -32,7 +32,7 @@ W każdej ekipie jest ktoś, kto planuje za wszystkich. Itino robi to za niego.
 
 **Opóźniony lot może się Wam zwrócić.** Zaznaczacie, o ile później dolecieliście, a Itino liczy, ile należy się całej ekipie.
 
-**Za granicą nie jesteście sami.** Okradziono Was albo ktoś zachorował? „Pomoc na miejscu” prowadzi krok po kroku, także bez internetu. Telefon mówi za Was po portugalsku.
+**Za granicą nie jesteście sami.** Okradziono Was albo ktoś zachorował? „Pomoc na miejscu” prowadzi krok po kroku, także bez internetu. Telefon mówi za Was w miejscowym języku.
 
 <p align="center"><img src="obrazy/po-powrocie.png" width="100%" alt="Trzy ekrany Itino: głosowanie ekipy, Ziemia z krajem do zdrapania i film z wyjazdu."></p>
 
@@ -58,9 +58,9 @@ Gotowe wycieczki, mapa, listy, przypomnienia i portfel na bilety nic nie kosztu
 
 Nie śledzimy Was, nie pokazujemy reklam i nie sprzedajemy danych. Wszystko, co wpiszecie, pobierzecie albo usuniecie jednym przyciskiem.
 
-## Najpierw Lizbona i Porto
+## Dokąd chcecie pojechać?
 
-Od nich zaczynamy, a kolejne miasta dojdą po premierze. Marzy Wam się inne? [Napiszcie do nas](https://github.com/8dev-me/Itino/issues/new/choose). A tu zobaczycie, [co nowego w Itino](CO-NOWEGO.md).
+[Napiszcie do nas](https://github.com/8dev-me/Itino/issues/new/choose), o jakim mieście marzycie. A tu zobaczycie, [co nowego w Itino](CO-NOWEGO.md).
 
 **Chcecie wyjechać z Itino jako pierwsi? Kliknijcie „Watch” i czekajcie na znak.**
 

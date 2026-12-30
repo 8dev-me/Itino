@@ -8,7 +8,7 @@ Every group has one person who plans for everybody. Itino does it for them. A fe
 
 > **Itino is coming to the App Store for iPhone.** Sign in to GitHub and click “Watch” at the top. Choose “Custom”, tick “Releases” and press “Apply”. GitHub will tell you on launch day.
 
-<p align="center"><img src="../obrazy/przed-wyjazdem.png" width="100%" alt="Three Itino screens: a chat that changes the plan, a finished plan for Lisbon and a packing list."></p>
+<p align="center"><img src="../obrazy/przed-wyjazdem.png" width="100%" alt="Three Itino screens: a chat that changes the plan, a finished plan and a packing list."></p>
 
 ## Before the trip
 
@@ -32,7 +32,7 @@ Every group has one person who plans for everybody. Itino does it for them. A fe
 
 **A delayed flight can pay you back.** Mark how late you landed, and Itino works out how much your whole crew is owed.
 
-**You are not alone abroad.** Robbed, or someone is ill? “Help on the spot” guides you step by step, even offline. The phone speaks Portuguese for you.
+**You are not alone abroad.** Robbed, or someone is ill? “Help on the spot” guides you step by step, even offline. The phone speaks the local language for you.
 
 <p align="center"><img src="../obrazy/po-powrocie.png" width="100%" alt="Three Itino screens: a crew vote, the Earth with a country to scratch off and a film of the trip."></p>
 
@@ -58,9 +58,9 @@ Ready-made trips, the map, lists, reminders and the ticket wallet cost nothing. 
 
 We don’t track you, show ads or sell your data. You can download or delete everything you enter with one button.
 
-## Lisbon and Porto first
+## Where do you want to go?
 
-We start with these two, and more cities will follow after launch. Dreaming of another one? [Write to us](https://github.com/8dev-me/Itino/issues/new/choose). And here is [what’s new in Itino](WHATS-NEW.md).
+[Write to us](https://github.com/8dev-me/Itino/issues/new/choose) about the city you dream of. And here is [what’s new in Itino](WHATS-NEW.md).
 
 **Want to be the first to travel with Itino? Click “Watch”, and GitHub will let you know.**
 
