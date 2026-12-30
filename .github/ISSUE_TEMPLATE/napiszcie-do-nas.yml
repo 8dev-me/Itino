@@ -1,0 +1,12 @@
+name: Napiszcie do nas · Write to us
+description: Pomysł, pytanie albo miasto, o którym marzycie. · An idea, a question or a city you dream of.
+body:
+  - type: textarea
+    id: wiadomosc
+    attributes:
+      label: Wasza wiadomość · Your message
+      description: |
+        Ta strona jest publiczna. Nie wpisujcie nazwisk, adresów ani numerów rezerwacji.
+        This page is public. Please leave out surnames, addresses and booking numbers.
+    validations:
+      required: true
