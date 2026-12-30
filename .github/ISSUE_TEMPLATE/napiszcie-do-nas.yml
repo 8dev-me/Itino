@@ -6,7 +6,7 @@ body:
     attributes:
       label: Wasza wiadomość · Your message
       description: |
-        Ta strona jest publiczna. Nie wpisujcie nazwisk, adresów ani numerów rezerwacji.
-        This page is public. Please leave out surnames, addresses and booking numbers.
+        Wiadomość zobaczy każdy, więc nie wpisujcie nazwisk, adresów ani numerów rezerwacji.
+        Everyone can read your message, so please leave out surnames, addresses and booking numbers.
     validations:
       required: true

@@ -6,7 +6,7 @@
 
 Every group has one person who plans for everybody. Itino does it for them. A few minutes of tapping and you have your trip day by day, with a map, times and a wallet for your tickets.
 
-> **Itino is coming to the App Store for iPhone.** Click “Watch” at the top of this page, choose “Custom”, tick “Releases” and press “Apply”. GitHub will tell you on launch day.
+> **Itino is coming to the App Store for iPhone.** Sign in to GitHub and click “Watch” at the top. Choose “Custom”, tick “Releases” and press “Apply”. GitHub will tell you on launch day.
 
 <p align="center"><img src="../obrazy/przed-wyjazdem.png" width="100%" alt="Three Itino screens: a chat that changes the plan, a finished plan for Lisbon and a packing list."></p>
 
