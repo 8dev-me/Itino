@@ -6,6 +6,12 @@
 
 Najnowsze jest na górze.
 
+## 0.3.6 (2 stycznia 2027)
+
+- Itino wita się po Waszemu i w minutę pokazuje, co gdzie jest.
+- Jasno w dzień, ciemno po zachodzie słońca. Albo zawsze tak, jak lubicie.
+- Sąsiedni dzień wyjazdu otwiera jeden ruch palca.
+
 ## 0.3.5 (2 stycznia 2027)
 
 - Nowe logo i druga ikona do wyboru: „Itino” podkreślone niebieskim markerem.

@@ -6,6 +6,12 @@
 
 The newest is at the top.
 
+## 0.3.6 (2027-01-02)
+
+- Itino greets you in your language and shows you around in a minute.
+- Light by day, dark after sunset. Or always the way you like it.
+- Swipe sideways to open the next day of your trip.
+
 ## 0.3.5 (2027-01-02)
 
 - A new logo and a second icon to choose from: “Itino” underlined with a blue marker.
