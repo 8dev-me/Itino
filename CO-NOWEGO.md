@@ -6,6 +6,13 @@
 
 Najnowsze jest na górze.
 
+## 0.3.5 (2 stycznia 2027)
+
+- Nowe logo i druga ikona do wyboru: „Itino” podkreślone niebieskim markerem.
+- Nowe dźwięki: drewno, szkło, migawka przy zdjęciu biletu i stempel w paszporcie.
+- W dniu podróży telefon mówi o pociągu i samolocie: kiedy wyjść, skąd odjazd i gdzie bilet.
+- Mówicie po swojemu: „ja, żona i dwójka dzieci”, „za dwa tygodnie”, „jak wrócić do hotelu?”. Itino rozumie.
+
 ## 0.3 (koniec grudnia 2026)
 
 - Film z wyjazdu i dziennik do wysłania rodzinie.

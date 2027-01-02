@@ -6,6 +6,13 @@
 
 The newest is at the top.
 
+## 0.3.5 (2027-01-02)
+
+- A new logo and a second icon to choose from: “Itino” underlined with a blue marker.
+- New sounds: wood, glass, a shutter when you photograph a ticket, and a passport stamp.
+- On travel days your phone talks about the train and the plane: when to leave, where from, and where your ticket is.
+- Ask in your own words: “how many days left?”, “where is the restroom?”, “how do we get back to the hotel?”.
+
 ## 0.3 (late December 2026)
 
 - A film of your trip and a diary to send to your family.
